@@ -1,0 +1,7 @@
+{
+  "url": "https://example.com/path/page.do",
+  "domain": "example.com",
+  "cookies": {},
+  "t_cookie": "",
+  "timeout_ms": 3000
+}

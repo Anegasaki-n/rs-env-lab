@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# 运行时产物 / 原站样本（不入库）
+ts.js
+vmp.js
+cfg.json
+
+# 环境变量 / 密钥
+.env
+.env.*
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+{
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "language": "zh-CN",
+  "languages": [
+    "zh-CN",
+    "zh"
+  ],
+  "platform": "Win32",
+  "hardwareConcurrency": 8,
+  "deviceMemory": 8,
+  "plugins": 5,
+  "mimeTypes": 2,
+  "screen": {
+    "width": 1235,
+    "height": 823,
+    "availWidth": 1235,
+    "availHeight": 783,
+    "colorDepth": 24
+  },
+  "innerWidth": 1222,
+  "innerHeight": 690,
+  "devicePixelRatio": 1.75,
+  "tzOffset": -480,
+  "tzName": "Asia/Shanghai",
+  "canvas": {
+    "len": 1570,
+    "hash": "df412309",
+    "dataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAAoCAYAAAC7HLUcAAAEPUlEQVR4AeyYTWhUVxiGn2QVF20nrtqk1mnppmMtlEKFoptCI7jsH/3bFIp1UwwFKUophZZIG5G6a20ruFBERXAj+IMbfyC6cKGOG9FojLpRYwLqLt73ztybm1HjVed678y8h3y555zvu+c79znnnTl3uqdXMm0rDgNcCkWgu1Cz8WRMoGAELJCCLYinUywCuQnkK75DlgaH4mRpYh1jAs0kkJtAmvkQHssEsiIwSyBT9LCMNXTxT2iqq0/JT1DmHX5hFV+HPsVEfvkWsh5dqZdxSig+2Vd3PXBRjmWJvBr7d1bMihujlzJDyFfiL9KMi4sJPCOBWCDapCv4geWcZZrvQ1vAraD2TZziMvOZZB7yX+EnxuhlEx/yFtd5jZscoBLHjvA6L3E39MWdD6lEeZVL48p+Yy8bGCApgqO8yUZ2If8WtgbewVn+hwztLhN4ZgKxQA4GW1mjreawLqENs5sz9BFtVG34QQ6Fvn4m+IALVOnjBe4hYe1nEVP0oLKb98I++dR+lMl/hGG2818cMkAV5Yo7gsqXnORjTgU1+IhzLGacA8wIMnT4nwk0mUAskCqvoE/pF9mEjjGyV/mDy8xPlVKbWrHneDnYuiUkLPWlurkepBdx5V3CWm4zr95bu1S4WqsE/yWqBdyiSl/Q8p8JZEcgFohSLOU8k6xGx5jIJhjkfUZ5XEkes0aYOV6NU6LMENr4Mr1rRN8y1EskjDF6w/wjrKfxG6Qe6osJPFcCsUAqXKO2QWtHpCedhT7Vl3MWHbP+Zymqq6+fCUZZRyS4IwyjfupFAjpDHxJFo68eEl6S3xZT9IRzrTDzrRIG+Z8JNJlALBCd63VsWcOncYo9vEuZIbSJSVEGqHKafvbxNhWupbijFjIZbPgr9IYN5fqclTQesTTmCcqo6IcBiflbjqtpM4HMCHRHI+tTfQf/BlvuDXQUkv3IZxzjT/qZIE3RMWsx4yzkBku4mOaWcOyN7OITVoV5F/Erape4Q/Il/AtOIuFoXhsYYCebSTsvXEzgKQnEAtH92nDJ45Dq6pNP7yGXWIuuasv0y5NMdZlEpmPSKOseu3l1n0z36dep6Aimdx61NcbP7JMbxf3NNtSnOMUk54GLCWREYJZAMsrhYU2gZQlYIA1L56YJJAlYIEkarptAAwELpAGImyaQJGCBJGm4bgINBCyQBiBumkCSQHfXZrpsz4VBKs7JxXE9fwL+Bsl/DTyDAhOwQAq8OJ5a/gQskPzXwDMoMAELpMCL46nlT8ACyX8NmjADD5EVAQskK7Iety0IWCBtsYx+iKwIWCBZkfW4bUHAAmmLZfRDZEXAAsmKbLuM2+HPYYF0+Abw489NwAKZm4+9HU7AAunwDeDHn5uABTI3H3s7nIAF0uEbIM/Hb4XcFkgrrJLnmBsBCyQ39E7cCgQskFZYJc8xNwIWSG7onbgVCNwHAAD//8HKhIUAAAAGSURBVAMA5lUcbxR7uEUAAAAASUVORK5CYII="
+  },
+  "webgl": {
+    "vendor": "WebKit",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00003EA0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)"
+  }
+}
